@@ -1,8 +1,11 @@
 import asyncio
 import json
+import logging
 import sys
 from mcp import ClientSession, StdioServerParameters
 from mcp.client.stdio import stdio_client
+
+logging.disable(logging.CRITICAL)
 
 
 async def main() -> dict:
